@@ -1,14 +1,14 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: [main]
+  # Deploys only after CI passes on a push to main (no direct push trigger), so a red
+  # build can't reach the site.
   workflow_dispatch:
   # Auto-deploy after a data refresh commits new JSON. Pushes made by a
   # workflow's GITHUB_TOKEN don't trigger `push` events, so the refresh
   # workflows can't fire this directly — workflow_run bridges that gap.
   workflow_run:
-    workflows: ["Refresh FRED Macro", "Monthly Data Refresh"]
+    workflows: ["CI", "Refresh FRED Macro", "Monthly Data Refresh"]
     types: [completed]
 
 permissions:
@@ -22,13 +22,17 @@ concurrency:
 
 jobs:
   build:
-    # For workflow_run, only deploy on a successful refresh; push/dispatch
-    # are unaffected (github.event.workflow_run is null for those).
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    # Manual dispatch always deploys. A workflow_run deploys only when the upstream run
+    # succeeded; for CI that must also be a push to main (never a pull request run).
+    if: >-
+      ${{ github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      (github.event.workflow_run.name != 'CI' ||
+      (github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main'))) }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: 20
           cache: npm
@@ -39,7 +43,7 @@ jobs:
         working-directory: frontend
         env:
           VITE_STATIC_DATA: "true"
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: frontend/dist
           include-hidden-files: true
@@ -52,4 +56,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      # Post-deploy smoke test: fail the run if the published site doesn't answer.
+      - name: Smoke test the deployed site
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: curl -fsSL --retry 5 --retry-delay 10 --retry-all-errors -o /dev/null "$PAGE_URL"
