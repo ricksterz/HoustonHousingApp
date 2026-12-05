@@ -2,38 +2,6 @@
  "zip": "77008",
  "series": [
   {
-   "month": "2002-11-01T00:00:00",
-   "mls_median_close_price": null,
-   "mls_median_list_price": null,
-   "mls_median_dom": null,
-   "mls_closed_count": null,
-   "redfin_median_sale_price": null,
-   "redfin_active_listings": null,
-   "redfin_months_supply": null,
-   "redfin_median_dom": null,
-   "redfin_new_listings": null,
-   "redfin_homes_sold": null,
-   "redfin_sale_to_list_ratio": null,
-   "redfin_median_sale_price_psf": null,
-   "zhvi": 262868.3391534574
-  },
-  {
-   "month": "2002-12-01T00:00:00",
-   "mls_median_close_price": null,
-   "mls_median_list_price": null,
-   "mls_median_dom": null,
-   "mls_closed_count": null,
-   "redfin_median_sale_price": null,
-   "redfin_active_listings": null,
-   "redfin_months_supply": null,
-   "redfin_median_dom": null,
-   "redfin_new_listings": null,
-   "redfin_homes_sold": null,
-   "redfin_sale_to_list_ratio": null,
-   "redfin_median_sale_price_psf": null,
-   "zhvi": 259897.9210945948
-  },
-  {
    "month": "2003-01-01T00:00:00",
    "mls_median_close_price": null,
    "mls_median_list_price": null,
@@ -47,7 +15,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 259707.57270952337
+   "zhvi": 258562.5752407239
   },
   {
    "month": "2003-02-01T00:00:00",
@@ -63,7 +31,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 259293.95777692265
+   "zhvi": 258150.78385160305
   },
   {
    "month": "2003-03-01T00:00:00",
@@ -79,7 +47,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 261411.82909015738
+   "zhvi": 260259.3179042118
   },
   {
    "month": "2003-04-01T00:00:00",
@@ -95,7 +63,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 262350.34669822716
+   "zhvi": 261193.69778046865
   },
   {
    "month": "2003-05-01T00:00:00",
@@ -111,7 +79,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 261871.63199573391
+   "zhvi": 260717.0936330005
   },
   {
    "month": "2003-06-01T00:00:00",
@@ -127,7 +95,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 259859.80616347803
+   "zhvi": 258714.1375285757
   },
   {
    "month": "2003-07-01T00:00:00",
@@ -143,7 +111,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 258548.90061243402
+   "zhvi": 257409.0114914754
   },
   {
    "month": "2003-08-01T00:00:00",
@@ -159,7 +127,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 258140.29488259487
+   "zhvi": 257002.20722056762
   },
   {
    "month": "2003-09-01T00:00:00",
@@ -175,7 +143,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 259281.09987890776
+   "zhvi": 258137.98264142554
   },
   {
    "month": "2003-10-01T00:00:00",
@@ -191,7 +159,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 260019.89532993062
+   "zhvi": 258873.52089469877
   },
   {
    "month": "2003-11-01T00:00:00",
@@ -207,7 +175,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 260820.81621340048
+   "zhvi": 259670.91068211818
   },
   {
    "month": "2003-12-01T00:00:00",
@@ -223,7 +191,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 262597.77797221486
+   "zhvi": 261440.0381806729
   },
   {
    "month": "2004-01-01T00:00:00",
@@ -239,7 +207,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 264848.2212221255
+   "zhvi": 263680.5596874556
   },
   {
    "month": "2004-02-01T00:00:00",
@@ -255,7 +223,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 267181.73953761015
+   "zhvi": 266003.7899988718
   },
   {
    "month": "2004-03-01T00:00:00",
@@ -271,7 +239,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 269334.2297826747
+   "zhvi": 268146.7903555342
   },
   {
    "month": "2004-04-01T00:00:00",
@@ -287,7 +255,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 271016.9572103382
+   "zhvi": 269822.09898279357
   },
   {
    "month": "2004-05-01T00:00:00",
@@ -303,7 +271,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 272513.98884064745
+   "zhvi": 271312.5305074166
   },
   {
    "month": "2004-06-01T00:00:00",
@@ -319,7 +287,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 273262.14887743624
+   "zhvi": 272057.3920599161
   },
   {
    "month": "2004-07-01T00:00:00",
@@ -335,7 +303,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 274995.58413299505
+   "zhvi": 273783.1849546487
   },
   {
    "month": "2004-08-01T00:00:00",
@@ -351,7 +319,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 276937.3765673497
+   "zhvi": 275716.4164240724
   },
   {
    "month": "2004-09-01T00:00:00",
@@ -367,7 +335,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 277938.549475782
+   "zhvi": 276713.17536631174
   },
   {
    "month": "2004-10-01T00:00:00",
@@ -383,7 +351,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 278221.2288729026
+   "zhvi": 276994.608487897
   },
   {
    "month": "2004-11-01T00:00:00",
@@ -399,7 +367,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 278409.05926996324
+   "zhvi": 277181.6107792272
   },
   {
    "month": "2004-12-01T00:00:00",
@@ -415,7 +383,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 279694.52729657554
+   "zhvi": 278461.4114407283
   },
   {
    "month": "2005-01-01T00:00:00",
@@ -431,7 +399,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 281701.82548269094
+   "zhvi": 280459.85986047675
   },
   {
    "month": "2005-02-01T00:00:00",
@@ -447,7 +415,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 283560.10066427995
+   "zhvi": 282309.94228758785
   },
   {
    "month": "2005-03-01T00:00:00",
@@ -463,7 +431,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 284957.4241801977
+   "zhvi": 283701.1052904634
   },
   {
    "month": "2005-04-01T00:00:00",
@@ -479,7 +447,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286181.6084290471
+   "zhvi": 284919.8923618195
   },
   {
    "month": "2005-05-01T00:00:00",
@@ -495,7 +463,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 287028.43586740555
+   "zhvi": 285762.98631153407
   },
   {
    "month": "2005-06-01T00:00:00",
@@ -511,7 +479,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 287952.4946521504
+   "zhvi": 286682.971110455
   },
   {
    "month": "2005-07-01T00:00:00",
@@ -527,7 +495,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 288415.0026679616
+   "zhvi": 287143.4400232017
   },
   {
    "month": "2005-08-01T00:00:00",
@@ -543,7 +511,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 288509.0284660343
+   "zhvi": 287237.05128079845
   },
   {
    "month": "2005-09-01T00:00:00",
@@ -559,7 +527,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 288054.72536326986
+   "zhvi": 286784.75110731827
   },
   {
    "month": "2005-10-01T00:00:00",
@@ -575,7 +543,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286994.9852839966
+   "zhvi": 285729.6832048926
   },
   {
    "month": "2005-11-01T00:00:00",
@@ -591,7 +559,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286242.8965285039
+   "zhvi": 284980.9102546049
   },
   {
    "month": "2005-12-01T00:00:00",
@@ -607,7 +575,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286263.0762991705
+   "zhvi": 285001.0010567978
   },
   {
    "month": "2006-01-01T00:00:00",
@@ -623,7 +591,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286408.76794741215
+   "zhvi": 285146.05038041744
   },
   {
    "month": "2006-02-01T00:00:00",
@@ -639,7 +607,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286291.4172787185
+   "zhvi": 285029.21708677453
   },
   {
    "month": "2006-03-01T00:00:00",
@@ -655,7 +623,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 285833.3795143953
+   "zhvi": 284573.19871709315
   },
   {
    "month": "2006-04-01T00:00:00",
@@ -671,7 +639,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 285582.3197808149
+   "zhvi": 284323.245854431
   },
   {
    "month": "2006-05-01T00:00:00",
@@ -687,7 +655,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286045.4835454447
+   "zhvi": 284784.367624934
   },
   {
    "month": "2006-06-01T00:00:00",
@@ -703,7 +671,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 286729.9865737641
+   "zhvi": 285465.85281966993
   },
   {
    "month": "2006-07-01T00:00:00",
@@ -719,7 +687,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 287506.4244109241
+   "zhvi": 286238.8675015135
   },
   {
    "month": "2006-08-01T00:00:00",
@@ -735,7 +703,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 288063.04300208745
+   "zhvi": 286793.0320753706
   },
   {
    "month": "2006-09-01T00:00:00",
@@ -751,7 +719,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 288558.44742521975
+   "zhvi": 287286.2523619197
   },
   {
    "month": "2006-10-01T00:00:00",
@@ -767,7 +735,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 289429.04689261265
+   "zhvi": 288153.0135346641
   },
   {
    "month": "2006-11-01T00:00:00",
@@ -783,7 +751,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 290372.83748518885
+   "zhvi": 289092.64314791915
   },
   {
    "month": "2006-12-01T00:00:00",
@@ -799,7 +767,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 291529.46370443143
+   "zhvi": 290244.1700391769
   },
   {
    "month": "2007-01-01T00:00:00",
@@ -815,7 +783,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 292354.8166752174
+   "zhvi": 291065.88419784594
   },
   {
    "month": "2007-02-01T00:00:00",
@@ -831,7 +799,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 292297.21144303493
+   "zhvi": 291008.5329353277
   },
   {
    "month": "2007-03-01T00:00:00",
@@ -847,7 +815,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 291514.16794221447
+   "zhvi": 290228.941712841
   },
   {
    "month": "2007-04-01T00:00:00",
@@ -863,7 +831,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 291173.2650249883
+   "zhvi": 289889.54176671914
   },
   {
    "month": "2007-05-01T00:00:00",
@@ -879,7 +847,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 291822.50401529676
+   "zhvi": 290535.91839536134
   },
   {
    "month": "2007-06-01T00:00:00",
@@ -895,7 +863,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 293676.7863632561
+   "zhvi": 292382.0255924281
   },
   {
    "month": "2007-07-01T00:00:00",
@@ -911,7 +879,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 295531.7868077175
+   "zhvi": 294228.8477200566
   },
   {
    "month": "2007-08-01T00:00:00",
@@ -927,7 +895,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 297312.76266443107
+   "zhvi": 296001.97161917546
   },
   {
    "month": "2007-09-01T00:00:00",
@@ -943,7 +911,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 297742.8169295247
+   "zhvi": 296430.12986314093
   },
   {
    "month": "2007-10-01T00:00:00",
@@ -959,7 +927,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 297737.86022247723
+   "zhvi": 296425.19500919903
   },
   {
    "month": "2007-11-01T00:00:00",
@@ -975,7 +943,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 297562.909466947
+   "zhvi": 296251.01557569904
   },
   {
    "month": "2007-12-01T00:00:00",
@@ -991,7 +959,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 298473.246416697
+   "zhvi": 297157.3390363839
   },
   {
    "month": "2008-01-01T00:00:00",
@@ -1007,7 +975,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 298873.6541824415
+   "zhvi": 297555.98148634075
   },
   {
    "month": "2008-02-01T00:00:00",
@@ -1023,7 +991,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 299189.9937104078
+   "zhvi": 297870.92633815267
   },
   {
    "month": "2008-03-01T00:00:00",
@@ -1039,7 +1007,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 299530.0072842532
+   "zhvi": 298209.4408618265
   },
   {
    "month": "2008-04-01T00:00:00",
@@ -1055,7 +1023,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 300572.7866170577
+   "zhvi": 299247.62279423897
   },
   {
    "month": "2008-05-01T00:00:00",
@@ -1071,7 +1039,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 301799.6485620457
+   "zhvi": 300469.07575632
   },
   {
    "month": "2008-06-01T00:00:00",
@@ -1087,7 +1055,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 303436.6644322554
+   "zhvi": 302098.87435901526
   },
   {
    "month": "2008-07-01T00:00:00",
@@ -1103,7 +1071,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305121.76996637456
+   "zhvi": 303776.55060814624
   },
   {
    "month": "2008-08-01T00:00:00",
@@ -1119,7 +1087,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306627.55531115347
+   "zhvi": 305275.6972539056
   },
   {
    "month": "2008-09-01T00:00:00",
@@ -1135,7 +1103,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306821.75598945905
+   "zhvi": 305469.04174121615
   },
   {
    "month": "2008-10-01T00:00:00",
@@ -1151,7 +1119,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306325.547032879
+   "zhvi": 304975.0204682425
   },
   {
    "month": "2008-11-01T00:00:00",
@@ -1167,7 +1135,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 304816.76286431396
+   "zhvi": 303472.88821989665
   },
   {
    "month": "2008-12-01T00:00:00",
@@ -1183,7 +1151,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 303417.0988661427
+   "zhvi": 302079.39505347406
   },
   {
    "month": "2009-01-01T00:00:00",
@@ -1199,7 +1167,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 302205.34021977824
+   "zhvi": 300872.9788026679
   },
   {
    "month": "2009-02-01T00:00:00",
@@ -1215,7 +1183,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 302757.30491295917
+   "zhvi": 301422.5099966252
   },
   {
    "month": "2009-03-01T00:00:00",
@@ -1231,7 +1199,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 302998.22798056627
+   "zhvi": 301662.37088379724
   },
   {
    "month": "2009-04-01T00:00:00",
@@ -1247,7 +1215,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 303986.7411733462
+   "zhvi": 302646.5259244763
   },
   {
    "month": "2009-05-01T00:00:00",
@@ -1263,7 +1231,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305445.02369941166
+   "zhvi": 304098.3791817156
   },
   {
    "month": "2009-06-01T00:00:00",
@@ -1279,7 +1247,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 308158.0024033163
+   "zhvi": 306799.39691845834
   },
   {
    "month": "2009-07-01T00:00:00",
@@ -1295,7 +1263,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 310941.0935248616
+   "zhvi": 309570.21796155977
   },
   {
    "month": "2009-08-01T00:00:00",
@@ -1311,7 +1279,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 312058.6227581806
+   "zhvi": 310682.8202374931
   },
   {
    "month": "2009-09-01T00:00:00",
@@ -1327,7 +1295,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 311313.68762681837
+   "zhvi": 309941.16937247285
   },
   {
    "month": "2009-10-01T00:00:00",
@@ -1343,7 +1311,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 309148.31619743985
+   "zhvi": 307785.34462199855
   },
   {
    "month": "2009-11-01T00:00:00",
@@ -1359,7 +1327,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 307558.6907911719
+   "zhvi": 306202.7275484008
   },
   {
    "month": "2009-12-01T00:00:00",
@@ -1375,7 +1343,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 307219.41895633104
+   "zhvi": 305864.95149355615
   },
   {
    "month": "2010-01-01T00:00:00",
@@ -1391,7 +1359,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306902.60361007316
+   "zhvi": 305549.53292123816
   },
   {
    "month": "2010-02-01T00:00:00",
@@ -1407,7 +1375,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 307290.5674405061
+   "zhvi": 305935.7862986442
   },
   {
    "month": "2010-03-01T00:00:00",
@@ -1423,7 +1391,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 307781.99157463113
+   "zhvi": 306425.04384446447
   },
   {
    "month": "2010-04-01T00:00:00",
@@ -1439,7 +1407,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 309842.8260928441
+   "zhvi": 308476.79256559286
   },
   {
    "month": "2010-05-01T00:00:00",
@@ -1455,7 +1423,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 312053.8284763992
+   "zhvi": 310678.04709271743
   },
   {
    "month": "2010-06-01T00:00:00",
@@ -1471,7 +1439,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 313476.209914211
+   "zhvi": 312094.15754224436
   },
   {
    "month": "2010-07-01T00:00:00",
@@ -1487,7 +1455,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 313080.1133329461
+   "zhvi": 311699.8072696381
   },
   {
    "month": "2010-08-01T00:00:00",
@@ -1503,7 +1471,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 310561.30793787574
+   "zhvi": 309192.106771401
   },
   {
    "month": "2010-09-01T00:00:00",
@@ -1519,7 +1487,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 308355.49801666924
+   "zhvi": 306996.02181412256
   },
   {
    "month": "2010-10-01T00:00:00",
@@ -1535,7 +1503,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306393.6610315654
+   "zhvi": 305042.8341662664
   },
   {
    "month": "2010-11-01T00:00:00",
@@ -1551,7 +1519,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305511.00793839147
+   "zhvi": 304164.072509707
   },
   {
    "month": "2010-12-01T00:00:00",
@@ -1567,7 +1535,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305182.43985107687
+   "zhvi": 303836.95301175915
   },
   {
    "month": "2011-01-01T00:00:00",
@@ -1583,7 +1551,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305194.2338965644
+   "zhvi": 303848.6950597169
   },
   {
    "month": "2011-02-01T00:00:00",
@@ -1599,7 +1567,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305447.214826881
+   "zhvi": 304100.56064895267
   },
   {
    "month": "2011-03-01T00:00:00",
@@ -1615,7 +1583,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 304697.1041684952
+   "zhvi": 303353.757074747
   },
   {
    "month": "2011-04-01T00:00:00",
@@ -1631,7 +1599,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 304685.26789299777
+   "zhvi": 303341.9729829628
   },
   {
    "month": "2011-05-01T00:00:00",
@@ -1647,7 +1615,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 305244.61962121446
+   "zhvi": 303898.8586440321
   },
   {
    "month": "2011-06-01T00:00:00",
@@ -1663,7 +1631,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306721.70533461473
+   "zhvi": 305369.4321892063
   },
   {
    "month": "2011-07-01T00:00:00",
@@ -1679,7 +1647,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 308123.36512483726
+   "zhvi": 306764.91234864184
   },
   {
    "month": "2011-08-01T00:00:00",
@@ -1695,7 +1663,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 308334.25663235807
+   "zhvi": 306974.8740787218
   },
   {
    "month": "2011-09-01T00:00:00",
@@ -1711,7 +1679,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 307598.6683917473
+   "zhvi": 306242.5288959272
   },
   {
    "month": "2011-10-01T00:00:00",
@@ -1727,7 +1695,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306955.10251811636
+   "zhvi": 305601.8003723536
   },
   {
    "month": "2011-11-01T00:00:00",
@@ -1743,7 +1711,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306187.23451804
+   "zhvi": 304837.317744938
   },
   {
    "month": "2011-12-01T00:00:00",
@@ -1759,7 +1727,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 306197.9785455508
+   "zhvi": 304848.0144042333
   },
   {
    "month": "2012-01-01T00:00:00",
@@ -1775,7 +1743,7 @@
    "redfin_homes_sold": 180.0,
    "redfin_sale_to_list_ratio": 96.64157862,
    "redfin_median_sale_price_psf": 158.950878182,
-   "zhvi": 305789.81595249585
+   "zhvi": 304441.65131641045
   },
   {
    "month": "2012-02-01T00:00:00",
@@ -1791,7 +1759,7 @@
    "redfin_homes_sold": 217.0,
    "redfin_sale_to_list_ratio": 97.43743875999999,
    "redfin_median_sale_price_psf": 161.792905081,
-   "zhvi": 306558.4910910454
+   "zhvi": 305206.93752379104
   },
   {
    "month": "2012-03-01T00:00:00",
@@ -1807,7 +1775,7 @@
    "redfin_homes_sold": 254.0,
    "redfin_sale_to_list_ratio": 97.73534907,
    "redfin_median_sale_price_psf": 163.038386219,
-   "zhvi": 306930.5278229327
+   "zhvi": 305577.3340219652
   },
   {
    "month": "2012-04-01T00:00:00",
@@ -1823,7 +1791,7 @@
    "redfin_homes_sold": 280.0,
    "redfin_sale_to_list_ratio": 98.03347144,
    "redfin_median_sale_price_psf": 160.89352051,
-   "zhvi": 308258.2518883871
+   "zhvi": 306899.20442409214
   },
   {
    "month": "2012-05-01T00:00:00",
@@ -1839,7 +1807,7 @@
    "redfin_homes_sold": 292.0,
    "redfin_sale_to_list_ratio": 97.97984507000001,
    "redfin_median_sale_price_psf": 159.32891926,
-   "zhvi": 309512.1721253007
+   "zhvi": 308147.59638363455
   },
   {
    "month": "2012-06-01T00:00:00",
@@ -1855,7 +1823,7 @@
    "redfin_homes_sold": 288.0,
    "redfin_sale_to_list_ratio": 98.02132006,
    "redfin_median_sale_price_psf": 157.356785215,
-   "zhvi": 311812.6610935175
+   "zhvi": 310437.9429674067
   },
   {
    "month": "2012-07-01T00:00:00",
@@ -1871,7 +1839,7 @@
    "redfin_homes_sold": 259.0,
    "redfin_sale_to_list_ratio": 97.87500253,
    "redfin_median_sale_price_psf": 155.026098304,
-   "zhvi": 314247.8736915726
+   "zhvi": 312862.4192121407
   },
   {
    "month": "2012-08-01T00:00:00",
@@ -1887,7 +1855,7 @@
    "redfin_homes_sold": 265.0,
    "redfin_sale_to_list_ratio": 97.76204918,
    "redfin_median_sale_price_psf": 155.042412818,
-   "zhvi": 317104.7934422683
+   "zhvi": 315706.7433890956
   },
   {
    "month": "2012-09-01T00:00:00",
@@ -1903,7 +1871,7 @@
    "redfin_homes_sold": 236.0,
    "redfin_sale_to_list_ratio": 97.60423044,
    "redfin_median_sale_price_psf": 165.722351807,
-   "zhvi": 319177.7203118303
+   "zhvi": 317770.5311488738
   },
   {
    "month": "2012-10-01T00:00:00",
@@ -1919,7 +1887,7 @@
    "redfin_homes_sold": 248.0,
    "redfin_sale_to_list_ratio": 97.9036747,
    "redfin_median_sale_price_psf": 165.590704468,
-   "zhvi": 320427.4312461135
+   "zhvi": 319014.7323637385
   },
   {
    "month": "2012-11-01T00:00:00",
@@ -1935,7 +1903,7 @@
    "redfin_homes_sold": 197.0,
    "redfin_sale_to_list_ratio": 97.82307764,
    "redfin_median_sale_price_psf": 163.738019169,
-   "zhvi": 321711.64157879615
+   "zhvi": 320293.2808762247
   },
   {
    "month": "2012-12-01T00:00:00",
@@ -1951,7 +1919,7 @@
    "redfin_homes_sold": 201.0,
    "redfin_sale_to_list_ratio": 98.2358678,
    "redfin_median_sale_price_psf": 165.226232842,
-   "zhvi": 323537.41165812756
+   "zhvi": 322111.0015094132
   },
   {
    "month": "2013-01-01T00:00:00",
@@ -1967,7 +1935,7 @@
    "redfin_homes_sold": 187.0,
    "redfin_sale_to_list_ratio": 98.5186338,
    "redfin_median_sale_price_psf": 177.608845888,
-   "zhvi": 326535.78467151255
+   "zhvi": 325096.1553106087
   },
   {
    "month": "2013-02-01T00:00:00",
@@ -1983,7 +1951,7 @@
    "redfin_homes_sold": 240.0,
    "redfin_sale_to_list_ratio": 98.87166966,
    "redfin_median_sale_price_psf": 180.723850548,
-   "zhvi": 330391.16699072445
+   "zhvi": 328934.54003922007
   },
   {
    "month": "2013-03-01T00:00:00",
@@ -1999,7 +1967,7 @@
    "redfin_homes_sold": 283.0,
    "redfin_sale_to_list_ratio": 99.24351495,
    "redfin_median_sale_price_psf": 177.434030937,
-   "zhvi": 334603.5934480829
+   "zhvi": 333128.39477153844
   },
   {
    "month": "2013-04-01T00:00:00",
@@ -2015,7 +1983,7 @@
    "redfin_homes_sold": 305.0,
    "redfin_sale_to_list_ratio": 99.63359268,
    "redfin_median_sale_price_psf": 183.02919708,
-   "zhvi": 339293.95170952985
+   "zhvi": 337798.0742045589
   },
   {
    "month": "2013-05-01T00:00:00",
@@ -2031,7 +1999,7 @@
    "redfin_homes_sold": 304.0,
    "redfin_sale_to_list_ratio": 100.1488525,
    "redfin_median_sale_price_psf": 188.147706968,
-   "zhvi": 344639.2693364092
+   "zhvi": 343119.8254213839
   },
   {
    "month": "2013-06-01T00:00:00",
@@ -2047,7 +2015,7 @@
    "redfin_homes_sold": 287.0,
    "redfin_sale_to_list_ratio": 100.2622454,
    "redfin_median_sale_price_psf": 193.551019698,
-   "zhvi": 350858.7806064735
+   "zhvi": 349311.9161407607
   },
   {
    "month": "2013-07-01T00:00:00",
@@ -2063,7 +2031,7 @@
    "redfin_homes_sold": 283.0,
    "redfin_sale_to_list_ratio": 100.02575549999999,
    "redfin_median_sale_price_psf": 197.104414683,
-   "zhvi": 357001.211802559
+   "zhvi": 355427.26661640964
   },
   {
    "month": "2013-08-01T00:00:00",
@@ -2079,7 +2047,7 @@
    "redfin_homes_sold": 271.0,
    "redfin_sale_to_list_ratio": 99.43599823,
    "redfin_median_sale_price_psf": 187.104072398,
-   "zhvi": 363255.34071579436
+   "zhvi": 361653.82235686266
   },
   {
    "month": "2013-09-01T00:00:00",
@@ -2095,7 +2063,7 @@
    "redfin_homes_sold": 274.0,
    "redfin_sale_to_list_ratio": 98.93508921,
    "redfin_median_sale_price_psf": 182.950383142,
-   "zhvi": 369586.0083413311
+   "zhvi": 367956.5793661188
   },
   {
    "month": "2013-10-01T00:00:00",
@@ -2111,7 +2079,7 @@
    "redfin_homes_sold": 271.0,
    "redfin_sale_to_list_ratio": 98.9775499,
    "redfin_median_sale_price_psf": 182.711111111,
-   "zhvi": 375352.7871630245
+   "zhvi": 373697.93364171573
   },
   {
    "month": "2013-11-01T00:00:00",
@@ -2127,7 +2095,7 @@
    "redfin_homes_sold": 249.0,
    "redfin_sale_to_list_ratio": 98.77063037,
    "redfin_median_sale_price_psf": 188.26619965,
-   "zhvi": 379616.8025341225
+   "zhvi": 377943.14984282455
   },
   {
    "month": "2013-12-01T00:00:00",
@@ -2143,7 +2111,7 @@
    "redfin_homes_sold": 235.0,
    "redfin_sale_to_list_ratio": 98.63680229,
    "redfin_median_sale_price_psf": 192.355795148,
-   "zhvi": 383573.7673430893
+   "zhvi": 381882.6692048099
   },
   {
    "month": "2014-01-01T00:00:00",
@@ -2159,7 +2127,7 @@
    "redfin_homes_sold": 241.0,
    "redfin_sale_to_list_ratio": 98.93413988,
    "redfin_median_sale_price_psf": 192.488262911,
-   "zhvi": 388279.2597663297
+   "zhvi": 386567.4160762057
   },
   {
    "month": "2014-02-01T00:00:00",
@@ -2175,7 +2143,7 @@
    "redfin_homes_sold": 261.0,
    "redfin_sale_to_list_ratio": 99.06024342,
    "redfin_median_sale_price_psf": 193.675889328,
-   "zhvi": 393855.7475573383
+   "zhvi": 392119.31827527774
   },
   {
    "month": "2014-03-01T00:00:00",
@@ -2191,7 +2159,7 @@
    "redfin_homes_sold": 277.0,
    "redfin_sale_to_list_ratio": 99.64067306,
    "redfin_median_sale_price_psf": 200.892857143,
-   "zhvi": 399087.0093344631
+   "zhvi": 397327.51649121736
   },
   {
    "month": "2014-04-01T00:00:00",
@@ -2207,7 +2175,7 @@
    "redfin_homes_sold": 271.0,
    "redfin_sale_to_list_ratio": 99.38243404,
    "redfin_median_sale_price_psf": 204.846582985,
-   "zhvi": 403953.03090356925
+   "zhvi": 402172.08476837055
   },
   {
    "month": "2014-05-01T00:00:00",
@@ -2223,7 +2191,7 @@
    "redfin_homes_sold": 305.0,
    "redfin_sale_to_list_ratio": 99.69043433,
    "redfin_median_sale_price_psf": 210.843373494,
-   "zhvi": 408088.32477252063
+   "zhvi": 406289.1469740581
   },
   {
    "month": "2014-06-01T00:00:00",
@@ -2239,7 +2207,7 @@
    "redfin_homes_sold": 317.0,
    "redfin_sale_to_list_ratio": 99.61924818,
    "redfin_median_sale_price_psf": 213.49862259,
-   "zhvi": 412021.92891283677
+   "zhvi": 410205.4086597937
   },
   {
    "month": "2014-07-01T00:00:00",
@@ -2255,7 +2223,7 @@
    "redfin_homes_sold": 316.0,
    "redfin_sale_to_list_ratio": 99.36226837,
    "redfin_median_sale_price_psf": 207.820005718,
-   "zhvi": 416954.57256835204
+   "zhvi": 415116.30530022905
   },
   {
    "month": "2014-08-01T00:00:00",
@@ -2271,7 +2239,7 @@
    "redfin_homes_sold": 293.0,
    "redfin_sale_to_list_ratio": 99.05171929,
    "redfin_median_sale_price_psf": 205.204349796,
-   "zhvi": 423778.13925581146
+   "zhvi": 421909.7882804488
   },
   {
    "month": "2014-09-01T00:00:00",
@@ -2287,7 +2255,7 @@
    "redfin_homes_sold": 260.0,
    "redfin_sale_to_list_ratio": 98.51971185000001,
    "redfin_median_sale_price_psf": 206.290470694,
-   "zhvi": 431124.6849247627
+   "zhvi": 429223.9445349998
   },
   {
    "month": "2014-10-01T00:00:00",
@@ -2303,7 +2271,7 @@
    "redfin_homes_sold": 297.0,
    "redfin_sale_to_list_ratio": 98.69399800000001,
    "redfin_median_sale_price_psf": 206.376561827,
-   "zhvi": 438396.79897607333
+   "zhvi": 436463.9973256599
   },
   {
    "month": "2014-11-01T00:00:00",
@@ -2319,7 +2287,7 @@
    "redfin_homes_sold": 247.0,
    "redfin_sale_to_list_ratio": 98.54323608,
    "redfin_median_sale_price_psf": 209.273697169,
-   "zhvi": 444936.2018761173
+   "zhvi": 442974.56933837204
   },
   {
    "month": "2014-12-01T00:00:00",
@@ -2335,7 +2303,7 @@
    "redfin_homes_sold": 232.0,
    "redfin_sale_to_list_ratio": 98.66902659,
    "redfin_median_sale_price_psf": 202.171940205,
-   "zhvi": 451681.82015376695
+   "zhvi": 449690.4475673476
   },
   {
    "month": "2015-01-01T00:00:00",
@@ -2351,7 +2319,7 @@
    "redfin_homes_sold": 185.0,
    "redfin_sale_to_list_ratio": 98.64651371,
    "redfin_median_sale_price_psf": 209.143968872,
-   "zhvi": 458349.06453235826
+   "zhvi": 456328.2974317255
   },
   {
    "month": "2015-02-01T00:00:00",
@@ -2367,7 +2335,7 @@
    "redfin_homes_sold": 260.0,
    "redfin_sale_to_list_ratio": 98.61138777000001,
    "redfin_median_sale_price_psf": 209.275782985,
-   "zhvi": 463883.1351971915
+   "zhvi": 461837.96951303905
   },
   {
    "month": "2015-03-01T00:00:00",
@@ -2383,7 +2351,7 @@
    "redfin_homes_sold": 290.0,
    "redfin_sale_to_list_ratio": 98.56395546,
    "redfin_median_sale_price_psf": 211.653034143,
-   "zhvi": 467868.4019307094
+   "zhvi": 465805.6660221897
   },
   {
    "month": "2015-04-01T00:00:00",
@@ -2399,7 +2367,7 @@
    "redfin_homes_sold": 331.0,
    "redfin_sale_to_list_ratio": 98.36345422000001,
    "redfin_median_sale_price_psf": 207.693836978,
-   "zhvi": 469466.1174383236
+   "zhvi": 467396.33752953477
   },
   {
    "month": "2015-05-01T00:00:00",
@@ -2415,7 +2383,7 @@
    "redfin_homes_sold": 328.0,
    "redfin_sale_to_list_ratio": 98.04577076999999,
    "redfin_median_sale_price_psf": 208.433665578,
-   "zhvi": 470514.9249736685
+   "zhvi": 468440.521087378
   },
   {
    "month": "2015-06-01T00:00:00",
@@ -2431,7 +2399,7 @@
    "redfin_homes_sold": 338.0,
    "redfin_sale_to_list_ratio": 97.90759995,
    "redfin_median_sale_price_psf": 207.198052744,
-   "zhvi": 470951.66701496375
+   "zhvi": 468875.3376225103
   },
   {
    "month": "2015-07-01T00:00:00",
@@ -2447,7 +2415,7 @@
    "redfin_homes_sold": 297.0,
    "redfin_sale_to_list_ratio": 97.84663647,
    "redfin_median_sale_price_psf": 214.601769912,
-   "zhvi": 471159.8324824827
+   "zhvi": 469082.58533114026
   },
   {
    "month": "2015-08-01T00:00:00",
@@ -2463,7 +2431,7 @@
    "redfin_homes_sold": 267.0,
    "redfin_sale_to_list_ratio": 98.02003508,
    "redfin_median_sale_price_psf": 206.010664081,
-   "zhvi": 470595.88293942733
+   "zhvi": 468521.12212605565
   },
   {
    "month": "2015-09-01T00:00:00",
@@ -2479,7 +2447,7 @@
    "redfin_homes_sold": 220.0,
    "redfin_sale_to_list_ratio": 97.95029091,
    "redfin_median_sale_price_psf": 206.493704134,
-   "zhvi": 469750.32739741734
+   "zhvi": 467679.29446515924
   },
   {
    "month": "2015-10-01T00:00:00",
@@ -2495,7 +2463,7 @@
    "redfin_homes_sold": 228.0,
    "redfin_sale_to_list_ratio": 97.70710919999999,
    "redfin_median_sale_price_psf": 196.229151257,
-   "zhvi": 468505.45990197285
+   "zhvi": 466439.91533540393
   },
   {
    "month": "2015-11-01T00:00:00",
@@ -2511,7 +2479,7 @@
    "redfin_homes_sold": 185.0,
    "redfin_sale_to_list_ratio": 97.69148958,
    "redfin_median_sale_price_psf": 199.724517906,
-   "zhvi": 466394.77947720164
+   "zhvi": 464338.5404681049
   },
   {
    "month": "2015-12-01T00:00:00",
@@ -2527,7 +2495,7 @@
    "redfin_homes_sold": 187.0,
    "redfin_sale_to_list_ratio": 97.48885952,
    "redfin_median_sale_price_psf": 193.370165746,
-   "zhvi": 463783.11453724606
+   "zhvi": 461738.38982368726
   },
   {
    "month": "2016-01-01T00:00:00",
@@ -2543,7 +2511,7 @@
    "redfin_homes_sold": 186.0,
    "redfin_sale_to_list_ratio": 97.51811296,
    "redfin_median_sale_price_psf": 195.008405255,
-   "zhvi": 462009.16582525725
+   "zhvi": 459972.262088052
   },
   {
    "month": "2016-02-01T00:00:00",
@@ -2559,7 +2527,7 @@
    "redfin_homes_sold": 235.0,
    "redfin_sale_to_list_ratio": 97.49499433,
    "redfin_median_sale_price_psf": 197.093023256,
-   "zhvi": 461333.33575828583
+   "zhvi": 459299.4116173548
   },
   {
    "month": "2016-03-01T00:00:00",
@@ -2575,7 +2543,7 @@
    "redfin_homes_sold": 284.0,
    "redfin_sale_to_list_ratio": 97.76504715,
    "redfin_median_sale_price_psf": 203.68837074,
-   "zhvi": 460705.5317262253
+   "zhvi": 458674.37544462184
   },
   {
    "month": "2016-04-01T00:00:00",
@@ -2591,7 +2559,7 @@
    "redfin_homes_sold": 302.0,
    "redfin_sale_to_list_ratio": 97.74273235999999,
    "redfin_median_sale_price_psf": 205.138384953,
-   "zhvi": 458274.2640661532
+   "zhvi": 456253.8267454477
   },
   {
    "month": "2016-05-01T00:00:00",
@@ -2607,7 +2575,7 @@
    "redfin_homes_sold": 300.0,
    "redfin_sale_to_list_ratio": 97.81790486,
    "redfin_median_sale_price_psf": 206.717813342,
-   "zhvi": 455515.8592817343
+   "zhvi": 453507.58320247097
   },
   {
    "month": "2016-06-01T00:00:00",
@@ -2623,7 +2591,7 @@
    "redfin_homes_sold": 294.0,
    "redfin_sale_to_list_ratio": 97.7209185,
    "redfin_median_sale_price_psf": 209.387336985,
-   "zhvi": 452686.60301557643
+   "zhvi": 450690.8005474194
   },
   {
    "month": "2016-07-01T00:00:00",
@@ -2639,7 +2607,7 @@
    "redfin_homes_sold": 287.0,
    "redfin_sale_to_list_ratio": 97.35791505,
    "redfin_median_sale_price_psf": 210.264183629,
-   "zhvi": 450600.84094336006
+   "zhvi": 448614.2341727651
   },
   {
    "month": "2016-08-01T00:00:00",
@@ -2655,7 +2623,7 @@
    "redfin_homes_sold": 275.0,
    "redfin_sale_to_list_ratio": 97.07888568,
    "redfin_median_sale_price_psf": 204.770477048,
-   "zhvi": 448487.1795810224
+   "zhvi": 446509.8915102424
   },
   {
    "month": "2016-09-01T00:00:00",
@@ -2671,7 +2639,7 @@
    "redfin_homes_sold": 253.0,
    "redfin_sale_to_list_ratio": 96.94865966,
    "redfin_median_sale_price_psf": 195.612431444,
-   "zhvi": 447039.4166906276
+   "zhvi": 445068.5115097557
   },
   {
    "month": "2016-10-01T00:00:00",
@@ -2687,7 +2655,7 @@
    "redfin_homes_sold": 277.0,
    "redfin_sale_to_list_ratio": 96.90228031,
    "redfin_median_sale_price_psf": 203.010150508,
-   "zhvi": 446602.37767827365
+   "zhvi": 444633.3993128492
   },
   {
    "month": "2016-11-01T00:00:00",
@@ -2703,7 +2671,7 @@
    "redfin_homes_sold": 246.0,
    "redfin_sale_to_list_ratio": 96.7540173,
    "redfin_median_sale_price_psf": 203.143424768,
-   "zhvi": 446762.2791003797
+   "zhvi": 444792.5957623522
   },
   {
    "month": "2016-12-01T00:00:00",
@@ -2719,7 +2687,7 @@
    "redfin_homes_sold": 235.0,
    "redfin_sale_to_list_ratio": 96.63090091,
    "redfin_median_sale_price_psf": 209.480122324,
-   "zhvi": 447137.18371101556
+   "zhvi": 445165.8474953853
   },
   {
    "month": "2017-01-01T00:00:00",
@@ -2735,7 +2703,7 @@
    "redfin_homes_sold": 229.0,
    "redfin_sale_to_list_ratio": 97.26697779999999,
    "redfin_median_sale_price_psf": 196.7572305,
-   "zhvi": 447603.3922276261
+   "zhvi": 445630.00059418165
   },
   {
    "month": "2017-02-01T00:00:00",
@@ -2751,7 +2719,7 @@
    "redfin_homes_sold": 276.0,
    "redfin_sale_to_list_ratio": 97.68291124000001,
    "redfin_median_sale_price_psf": 203.45406473,
-   "zhvi": 447905.4013492395
+   "zhvi": 445930.67821946554
   },
   {
    "month": "2017-03-01T00:00:00",
@@ -2767,7 +2735,7 @@
    "redfin_homes_sold": 329.0,
    "redfin_sale_to_list_ratio": 98.00547492,
    "redfin_median_sale_price_psf": 210.492227979,
-   "zhvi": 448823.87951247115
+   "zhvi": 446845.1070006901
   },
   {
    "month": "2017-04-01T00:00:00",
@@ -2783,7 +2751,7 @@
    "redfin_homes_sold": 336.0,
    "redfin_sale_to_list_ratio": 97.71469176000001,
    "redfin_median_sale_price_psf": 219.221593861,
-   "zhvi": 450329.6721352541
+   "zhvi": 448344.26089236606
   },
   {
    "month": "2017-05-01T00:00:00",
@@ -2799,7 +2767,7 @@
    "redfin_homes_sold": 360.0,
    "redfin_sale_to_list_ratio": 97.69410762,
    "redfin_median_sale_price_psf": 215.996353724,
-   "zhvi": 451189.95017645013
+   "zhvi": 449200.7461439667
   },
   {
    "month": "2017-06-01T00:00:00",
@@ -2815,7 +2783,7 @@
    "redfin_homes_sold": 308.0,
    "redfin_sale_to_list_ratio": 97.52819588,
    "redfin_median_sale_price_psf": 211.963243057,
-   "zhvi": 451672.70669370843
+   "zhvi": 449681.3742866668
   },
   {
    "month": "2017-07-01T00:00:00",
@@ -2831,7 +2799,7 @@
    "redfin_homes_sold": 266.0,
    "redfin_sale_to_list_ratio": 97.82963348,
    "redfin_median_sale_price_psf": 210.017221787,
-   "zhvi": 451026.56533646706
+   "zhvi": 449038.0816342623
   },
   {
    "month": "2017-08-01T00:00:00",
@@ -2847,7 +2815,7 @@
    "redfin_homes_sold": 240.0,
    "redfin_sale_to_list_ratio": 97.54992451,
    "redfin_median_sale_price_psf": 215.655117333,
-   "zhvi": 451188.1498992204
+   "zhvi": 449198.95380379027
   },
   {
    "month": "2017-09-01T00:00:00",
@@ -2863,7 +2831,7 @@
    "redfin_homes_sold": 253.0,
    "redfin_sale_to_list_ratio": 97.49371784,
    "redfin_median_sale_price_psf": 219.172932331,
-   "zhvi": 451499.72093114123
+   "zhvi": 449509.1511828785
   },
   {
    "month": "2017-10-01T00:00:00",
@@ -2879,7 +2847,7 @@
    "redfin_homes_sold": 256.0,
    "redfin_sale_to_list_ratio": 97.5059529,
    "redfin_median_sale_price_psf": 215.733840304,
-   "zhvi": 452496.26528618095
+   "zhvi": 450501.30197806866
   },
   {
    "month": "2017-11-01T00:00:00",
@@ -2895,7 +2863,7 @@
    "redfin_homes_sold": 226.0,
    "redfin_sale_to_list_ratio": 97.59148859999999,
    "redfin_median_sale_price_psf": 214.515552378,
-   "zhvi": 453627.97250903444
+   "zhvi": 451628.019735686
   },
   {
    "month": "2017-12-01T00:00:00",
@@ -2911,7 +2879,7 @@
    "redfin_homes_sold": 212.0,
    "redfin_sale_to_list_ratio": 97.45334625,
    "redfin_median_sale_price_psf": 208.333333333,
-   "zhvi": 453947.00171344844
+   "zhvi": 451945.64240571327
   },
   {
    "month": "2018-01-01T00:00:00",
@@ -2927,7 +2895,7 @@
    "redfin_homes_sold": 227.0,
    "redfin_sale_to_list_ratio": 97.49696729,
    "redfin_median_sale_price_psf": 207.19738277,
-   "zhvi": 453684.7326750334
+   "zhvi": 451684.5296577445
   },
   {
    "month": "2018-02-01T00:00:00",
@@ -2943,7 +2911,7 @@
    "redfin_homes_sold": 271.0,
    "redfin_sale_to_list_ratio": 97.70062872,
    "redfin_median_sale_price_psf": 207.750699161,
-   "zhvi": 452577.5233140686
+   "zhvi": 450582.20175596286
   },
   {
    "month": "2018-03-01T00:00:00",
@@ -2959,7 +2927,7 @@
    "redfin_homes_sold": 327.0,
    "redfin_sale_to_list_ratio": 97.94792275,
    "redfin_median_sale_price_psf": 216.409484381,
-   "zhvi": 452810.5264926395
+   "zhvi": 450814.1776712664
   },
   {
    "month": "2018-04-01T00:00:00",
@@ -2975,7 +2943,7 @@
    "redfin_homes_sold": 362.0,
    "redfin_sale_to_list_ratio": 98.05607865,
    "redfin_median_sale_price_psf": 223.137108793,
-   "zhvi": 454075.7883792582
+   "zhvi": 452073.8612775044
   },
   {
    "month": "2018-05-01T00:00:00",
@@ -2991,7 +2959,7 @@
    "redfin_homes_sold": 363.0,
    "redfin_sale_to_list_ratio": 98.22310996,
    "redfin_median_sale_price_psf": 216.831258051,
-   "zhvi": 456759.2020330439
+   "zhvi": 454745.44431037566
   },
   {
    "month": "2018-06-01T00:00:00",
@@ -3007,7 +2975,7 @@
    "redfin_homes_sold": 367.0,
    "redfin_sale_to_list_ratio": 98.29079979000001,
    "redfin_median_sale_price_psf": 210.304942166,
-   "zhvi": 459192.2858328132
+   "zhvi": 457167.8011422593
   },
   {
    "month": "2018-07-01T00:00:00",
@@ -3023,7 +2991,7 @@
    "redfin_homes_sold": 310.0,
    "redfin_sale_to_list_ratio": 98.16773766,
    "redfin_median_sale_price_psf": 207.067097939,
-   "zhvi": 460867.3770898422
+   "zhvi": 458835.5072651959
   },
   {
    "month": "2018-08-01T00:00:00",
@@ -3039,7 +3007,7 @@
    "redfin_homes_sold": 287.0,
    "redfin_sale_to_list_ratio": 97.83579245,
    "redfin_median_sale_price_psf": 216.666666667,
-   "zhvi": 461963.59669301106
+   "zhvi": 459926.8938607717
   },
   {
    "month": "2018-09-01T00:00:00",
@@ -3055,7 +3023,7 @@
    "redfin_homes_sold": 246.0,
    "redfin_sale_to_list_ratio": 97.83744792,
    "redfin_median_sale_price_psf": 218.77177667,
-   "zhvi": 462694.54110193317
+   "zhvi": 460654.61568558007
   },
   {
    "month": "2018-10-01T00:00:00",
@@ -3071,7 +3039,7 @@
    "redfin_homes_sold": 253.0,
    "redfin_sale_to_list_ratio": 97.88674067000001,
    "redfin_median_sale_price_psf": 215.053763441,
-   "zhvi": 463693.01322004717
+   "zhvi": 461648.68574473215
   },
   {
    "month": "2018-11-01T00:00:00",
@@ -3087,7 +3055,7 @@
    "redfin_homes_sold": 236.0,
    "redfin_sale_to_list_ratio": 97.81236961,
    "redfin_median_sale_price_psf": 211.843085689,
-   "zhvi": 464561.4917165695
+   "zhvi": 462513.3352975319
   },
   {
    "month": "2018-12-01T00:00:00",
@@ -3103,7 +3071,7 @@
    "redfin_homes_sold": 217.0,
    "redfin_sale_to_list_ratio": 97.62206955,
    "redfin_median_sale_price_psf": 207.050923335,
-   "zhvi": 465519.6160542329
+   "zhvi": 463467.23546132934
   },
   {
    "month": "2019-01-01T00:00:00",
@@ -3119,7 +3087,7 @@
    "redfin_homes_sold": 236.0,
    "redfin_sale_to_list_ratio": 97.72965755,
    "redfin_median_sale_price_psf": 217.322946199,
-   "zhvi": 466126.3449047916
+   "zhvi": 464071.28936871694
   },
   {
    "month": "2019-02-01T00:00:00",
@@ -3135,7 +3103,7 @@
    "redfin_homes_sold": 279.0,
    "redfin_sale_to_list_ratio": 98.29439612,
    "redfin_median_sale_price_psf": 219.948401393,
-   "zhvi": 466653.9715825566
+   "zhvi": 464596.58984858094
   },
   {
    "month": "2019-03-01T00:00:00",
@@ -3151,7 +3119,7 @@
    "redfin_homes_sold": 339.0,
    "redfin_sale_to_list_ratio": 98.22744885,
    "redfin_median_sale_price_psf": 220.905172414,
-   "zhvi": 467971.3443845217
+   "zhvi": 465908.1546238181
   },
   {
    "month": "2019-04-01T00:00:00",
@@ -3167,7 +3135,7 @@
    "redfin_homes_sold": 346.0,
    "redfin_sale_to_list_ratio": 98.33534428,
    "redfin_median_sale_price_psf": 223.88868368,
-   "zhvi": 469345.8892117478
+   "zhvi": 467276.6393645727
   },
   {
    "month": "2019-05-01T00:00:00",
@@ -3183,7 +3151,7 @@
    "redfin_homes_sold": 351.0,
    "redfin_sale_to_list_ratio": 98.04612228,
    "redfin_median_sale_price_psf": 223.727230266,
-   "zhvi": 470672.4422060978
+   "zhvi": 468597.34385860787
   },
   {
    "month": "2019-06-01T00:00:00",
@@ -3199,7 +3167,7 @@
    "redfin_homes_sold": 331.0,
    "redfin_sale_to_list_ratio": 97.98601232,
    "redfin_median_sale_price_psf": 223.300970874,
-   "zhvi": 471123.812272974
+   "zhvi": 469046.7239273538
   },
   {
    "month": "2019-07-01T00:00:00",
@@ -3215,7 +3183,7 @@
    "redfin_homes_sold": 312.0,
    "redfin_sale_to_list_ratio": 97.72995551,
    "redfin_median_sale_price_psf": 219.854098835,
-   "zhvi": 471291.7869525493
+   "zhvi": 469213.95804098825
   },
   {
    "month": "2019-08-01T00:00:00",
@@ -3231,7 +3199,7 @@
    "redfin_homes_sold": 288.0,
    "redfin_sale_to_list_ratio": 97.69995679,
    "redfin_median_sale_price_psf": 216.422317524,
-   "zhvi": 470963.0220443587
+   "zhvi": 468886.6425899074
   },
   {
    "month": "2019-09-01T00:00:00",
@@ -3247,7 +3215,7 @@
    "redfin_homes_sold": 253.0,
    "redfin_sale_to_list_ratio": 97.75025773,
    "redfin_median_sale_price_psf": 211.44741948,
-   "zhvi": 470685.0506238669
+   "zhvi": 468609.89668844664
   },
   {
    "month": "2019-10-01T00:00:00",
@@ -3263,7 +3231,7 @@
    "redfin_homes_sold": 270.0,
    "redfin_sale_to_list_ratio": 97.9236141,
    "redfin_median_sale_price_psf": 210.0,
-   "zhvi": 470925.09166550497
+   "zhvi": 468848.8794383214
   },
   {
    "month": "2019-11-01T00:00:00",
@@ -3279,7 +3247,7 @@
    "redfin_homes_sold": 232.0,
    "redfin_sale_to_list_ratio": 98.14211218,
    "redfin_median_sale_price_psf": 206.18556701,
-   "zhvi": 472152.3009873012
+   "zhvi": 470070.67824569746
   },
   {
    "month": "2019-12-01T00:00:00",
@@ -3295,7 +3263,7 @@
    "redfin_homes_sold": 221.0,
    "redfin_sale_to_list_ratio": 98.02156439000001,
    "redfin_median_sale_price_psf": 204.124251887,
-   "zhvi": 473001.3752047089
+   "zhvi": 470916.00906887295
   },
   {
    "month": "2020-01-01T00:00:00",
@@ -3311,7 +3279,7 @@
    "redfin_homes_sold": 210.0,
    "redfin_sale_to_list_ratio": 98.01931449,
    "redfin_median_sale_price_psf": 203.167984806,
-   "zhvi": 474330.08083865297
+   "zhvi": 472238.8567119553
   },
   {
    "month": "2020-02-01T00:00:00",
@@ -3327,7 +3295,7 @@
    "redfin_homes_sold": 252.0,
    "redfin_sale_to_list_ratio": 97.83638732,
    "redfin_median_sale_price_psf": 206.982392644,
-   "zhvi": 475809.51746496867
+   "zhvi": 473711.7708053517
   },
   {
    "month": "2020-03-01T00:00:00",
@@ -3343,7 +3311,7 @@
    "redfin_homes_sold": 274.0,
    "redfin_sale_to_list_ratio": 97.8504609,
    "redfin_median_sale_price_psf": 210.740110156,
-   "zhvi": 478399.86925784097
+   "zhvi": 476290.70226798416
   },
   {
    "month": "2020-04-01T00:00:00",
@@ -3359,7 +3327,7 @@
    "redfin_homes_sold": 290.0,
    "redfin_sale_to_list_ratio": 97.9997822,
    "redfin_median_sale_price_psf": 214.642397029,
-   "zhvi": 479832.7487313388
+   "zhvi": 477717.264469509
   },
   {
    "month": "2020-05-01T00:00:00",
@@ -3375,7 +3343,7 @@
    "redfin_homes_sold": 341.0,
    "redfin_sale_to_list_ratio": 98.16043633,
    "redfin_median_sale_price_psf": 215.881710214,
-   "zhvi": 480150.24781581986
+   "zhvi": 478033.3637655885
   },
   {
    "month": "2020-06-01T00:00:00",
@@ -3391,7 +3359,7 @@
    "redfin_homes_sold": 397.0,
    "redfin_sale_to_list_ratio": 98.2971586,
    "redfin_median_sale_price_psf": 215.733590734,
-   "zhvi": 479392.21917305613
+   "zhvi": 477278.67711577547
   },
   {
    "month": "2020-07-01T00:00:00",
@@ -3407,7 +3375,7 @@
    "redfin_homes_sold": 407.0,
    "redfin_sale_to_list_ratio": 98.09703664,
    "redfin_median_sale_price_psf": 218.539865514,
-   "zhvi": 479509.7247175783
+   "zhvi": 477395.6646024312
   },
   {
    "month": "2020-08-01T00:00:00",
@@ -3423,7 +3391,7 @@
    "redfin_homes_sold": 387.0,
    "redfin_sale_to_list_ratio": 98.00883092,
    "redfin_median_sale_price_psf": 221.179624665,
-   "zhvi": 481502.7698783613
+   "zhvi": 479379.92283551506
   },
   {
    "month": "2020-09-01T00:00:00",
@@ -3439,7 +3407,7 @@
    "redfin_homes_sold": 352.0,
    "redfin_sale_to_list_ratio": 98.11457458,
    "redfin_median_sale_price_psf": 223.244462863,
-   "zhvi": 485201.0962589402
+   "zhvi": 483061.94405294285
   },
   {
    "month": "2020-10-01T00:00:00",
@@ -3455,7 +3423,7 @@
    "redfin_homes_sold": 372.0,
    "redfin_sale_to_list_ratio": 98.2453794,
    "redfin_median_sale_price_psf": 222.137985284,
-   "zhvi": 489416.9352132439
+   "zhvi": 487259.19623720675
   },
   {
    "month": "2020-11-01T00:00:00",
@@ -3471,7 +3439,7 @@
    "redfin_homes_sold": 322.0,
    "redfin_sale_to_list_ratio": 98.23573965,
    "redfin_median_sale_price_psf": 220.351634235,
-   "zhvi": 493666.53628539504
+   "zhvi": 491490.061689059
   },
   {
    "month": "2020-12-01T00:00:00",
@@ -3487,7 +3455,7 @@
    "redfin_homes_sold": 306.0,
    "redfin_sale_to_list_ratio": 98.1142913,
    "redfin_median_sale_price_psf": 220.152542373,
-   "zhvi": 497358.8394699812
+   "zhvi": 495166.08626553114
   },
   {
    "month": "2021-01-01T00:00:00",
@@ -3503,7 +3471,7 @@
    "redfin_homes_sold": 321.0,
    "redfin_sale_to_list_ratio": 98.47672967,
    "redfin_median_sale_price_psf": 224.342444559,
-   "zhvi": 500751.36500990187
+   "zhvi": 498543.65485554276
   },
   {
    "month": "2021-02-01T00:00:00",
@@ -3519,7 +3487,7 @@
    "redfin_homes_sold": 401.0,
    "redfin_sale_to_list_ratio": 98.78856481,
    "redfin_median_sale_price_psf": 229.153405474,
-   "zhvi": 503617.9769145667
+   "zhvi": 501397.628455746
   },
   {
    "month": "2021-03-01T00:00:00",
@@ -3535,7 +3503,7 @@
    "redfin_homes_sold": 461.0,
    "redfin_sale_to_list_ratio": 99.34794907,
    "redfin_median_sale_price_psf": 240.201785021,
-   "zhvi": 506871.15111841663
+   "zhvi": 504636.46008117165
   },
   {
    "month": "2021-04-01T00:00:00",
@@ -3551,7 +3519,7 @@
    "redfin_homes_sold": 447.0,
    "redfin_sale_to_list_ratio": 99.6279372,
    "redfin_median_sale_price_psf": 241.056502679,
-   "zhvi": 510345.5964941214
+   "zhvi": 508095.5873391982
   },
   {
    "month": "2021-05-01T00:00:00",
@@ -3567,7 +3535,7 @@
    "redfin_homes_sold": 431.0,
    "redfin_sale_to_list_ratio": 99.84652212,
    "redfin_median_sale_price_psf": 240.201785021,
-   "zhvi": 514533.2379007195
+   "zhvi": 512264.76629296603
   },
   {
    "month": "2021-06-01T00:00:00",
@@ -3583,7 +3551,7 @@
    "redfin_homes_sold": 401.0,
    "redfin_sale_to_list_ratio": 99.49526263,
    "redfin_median_sale_price_psf": 230.263157895,
-   "zhvi": 518027.27579104825
+   "zhvi": 515743.3996862346
   },
   {
    "month": "2021-07-01T00:00:00",
@@ -3599,7 +3567,7 @@
    "redfin_homes_sold": 362.0,
    "redfin_sale_to_list_ratio": 99.2161392,
    "redfin_median_sale_price_psf": 226.175458117,
-   "zhvi": 520923.8183404024
+   "zhvi": 518627.17197304824
   },
   {
    "month": "2021-08-01T00:00:00",
@@ -3615,7 +3583,7 @@
    "redfin_homes_sold": 325.0,
    "redfin_sale_to_list_ratio": 98.86806736,
    "redfin_median_sale_price_psf": 226.175458117,
-   "zhvi": 522491.6731556829
+   "zhvi": 520188.1144377331
   },
   {
    "month": "2021-09-01T00:00:00",
@@ -3631,7 +3599,7 @@
    "redfin_homes_sold": 323.0,
    "redfin_sale_to_list_ratio": 98.73630448,
    "redfin_median_sale_price_psf": 235.532150776,
-   "zhvi": 523723.36787462834
+   "zhvi": 521414.3788670616
   },
   {
    "month": "2021-10-01T00:00:00",
@@ -3647,7 +3615,7 @@
    "redfin_homes_sold": 351.0,
    "redfin_sale_to_list_ratio": 98.773117,
    "redfin_median_sale_price_psf": 245.295698925,
-   "zhvi": 525436.0705609565
+   "zhvi": 523119.53059821273
   },
   {
    "month": "2021-11-01T00:00:00",
@@ -3663,7 +3631,7 @@
    "redfin_homes_sold": 334.0,
    "redfin_sale_to_list_ratio": 98.79872476,
    "redfin_median_sale_price_psf": 244.781410004,
-   "zhvi": 528132.9242331143
+   "zhvi": 525804.4943951693
   },
   {
    "month": "2021-12-01T00:00:00",
@@ -3679,7 +3647,7 @@
    "redfin_homes_sold": 325.0,
    "redfin_sale_to_list_ratio": 98.81606519,
    "redfin_median_sale_price_psf": 254.275015798,
-   "zhvi": 531627.4783098989
+   "zhvi": 529283.6416991333
   },
   {
    "month": "2022-01-01T00:00:00",
@@ -3695,7 +3663,7 @@
    "redfin_homes_sold": 315.0,
    "redfin_sale_to_list_ratio": 99.1995211,
    "redfin_median_sale_price_psf": 255.102040816,
-   "zhvi": 536780.1797907264
+   "zhvi": 534413.6259750235
   },
   {
    "month": "2022-02-01T00:00:00",
@@ -3711,7 +3679,7 @@
    "redfin_homes_sold": 347.0,
    "redfin_sale_to_list_ratio": 100.0457001,
    "redfin_median_sale_price_psf": 261.031518625,
-   "zhvi": 542611.2422039565
+   "zhvi": 540218.9804289747
   },
   {
    "month": "2022-03-01T00:00:00",
@@ -3727,7 +3695,7 @@
    "redfin_homes_sold": 387.0,
    "redfin_sale_to_list_ratio": 101.14119130000002,
    "redfin_median_sale_price_psf": 258.276077425,
-   "zhvi": 550276.3995503866
+   "zhvi": 547850.3436674083
   },
   {
    "month": "2022-04-01T00:00:00",
@@ -3743,7 +3711,7 @@
    "redfin_homes_sold": 359.0,
    "redfin_sale_to_list_ratio": 101.66327980000001,
    "redfin_median_sale_price_psf": 261.869799315,
-   "zhvi": 557913.0695417909
+   "zhvi": 555453.345145727
   },
   {
    "month": "2022-05-01T00:00:00",
@@ -3759,7 +3727,7 @@
    "redfin_homes_sold": 338.0,
    "redfin_sale_to_list_ratio": 101.14590770000001,
    "redfin_median_sale_price_psf": 268.347005957,
-   "zhvi": 565402.2882228281
+   "zhvi": 562909.5453962901
   },
   {
    "month": "2022-06-01T00:00:00",
@@ -3775,7 +3743,7 @@
    "redfin_homes_sold": 299.0,
    "redfin_sale_to_list_ratio": 99.65066411,
    "redfin_median_sale_price_psf": 261.075949367,
-   "zhvi": 571423.7923732951
+   "zhvi": 568904.5019688843
   },
   {
    "month": "2022-07-01T00:00:00",
@@ -3791,7 +3759,7 @@
    "redfin_homes_sold": 275.0,
    "redfin_sale_to_list_ratio": 98.71309153,
    "redfin_median_sale_price_psf": 259.30572982,
-   "zhvi": 574069.0611948103
+   "zhvi": 571538.1083422339
   },
   {
    "month": "2022-08-01T00:00:00",
@@ -3807,7 +3775,7 @@
    "redfin_homes_sold": 246.0,
    "redfin_sale_to_list_ratio": 98.18588294,
    "redfin_median_sale_price_psf": 253.257033319,
-   "zhvi": 573608.3264913278
+   "zhvi": 571079.4049236452
   },
   {
    "month": "2022-09-01T00:00:00",
@@ -3823,7 +3791,7 @@
    "redfin_homes_sold": 195.0,
    "redfin_sale_to_list_ratio": 98.10250666,
    "redfin_median_sale_price_psf": 256.446188341,
-   "zhvi": 570514.6858935925
+   "zhvi": 567999.4035533565
   },
   {
    "month": "2022-10-01T00:00:00",
@@ -3839,7 +3807,7 @@
    "redfin_homes_sold": 183.0,
    "redfin_sale_to_list_ratio": 97.86857845,
    "redfin_median_sale_price_psf": 259.462759463,
-   "zhvi": 567528.144500648
+   "zhvi": 565026.0292094116
   },
   {
    "month": "2022-11-01T00:00:00",
@@ -3855,7 +3823,7 @@
    "redfin_homes_sold": 163.0,
    "redfin_sale_to_list_ratio": 98.02246529,
    "redfin_median_sale_price_psf": 273.12599681,
-   "zhvi": 565895.6531563913
+   "zhvi": 563400.7351849615
   },
   {
    "month": "2022-12-01T00:00:00",
@@ -3871,7 +3839,7 @@
    "redfin_homes_sold": 167.0,
    "redfin_sale_to_list_ratio": 98.38903776,
    "redfin_median_sale_price_psf": 274.022211492,
-   "zhvi": 564666.1557394535
+   "zhvi": 562176.6583701862
   },
   {
    "month": "2023-01-01T00:00:00",
@@ -3887,7 +3855,7 @@
    "redfin_homes_sold": 193.0,
    "redfin_sale_to_list_ratio": 99.13595135,
    "redfin_median_sale_price_psf": 268.665158371,
-   "zhvi": 563959.3819274688
+   "zhvi": 561473.0005791065
   },
   {
    "month": "2023-02-01T00:00:00",
@@ -3903,7 +3871,7 @@
    "redfin_homes_sold": 233.0,
    "redfin_sale_to_list_ratio": 99.47914727,
    "redfin_median_sale_price_psf": 268.665158371,
-   "zhvi": 563448.8669560213
+   "zhvi": 560964.7363635534
   },
   {
    "month": "2023-03-01T00:00:00",
@@ -3919,7 +3887,7 @@
    "redfin_homes_sold": 281.0,
    "redfin_sale_to_list_ratio": 99.82987277000001,
    "redfin_median_sale_price_psf": 277.804779263,
-   "zhvi": 564082.9862024161
+   "zhvi": 561596.0599081347
   },
   {
    "month": "2023-04-01T00:00:00",
@@ -3935,7 +3903,7 @@
    "redfin_homes_sold": 280.0,
    "redfin_sale_to_list_ratio": 99.95360666,
    "redfin_median_sale_price_psf": 289.959129344,
-   "zhvi": 567028.4341919656
+   "zhvi": 564528.5220210794
   },
   {
    "month": "2023-05-01T00:00:00",
@@ -3951,7 +3919,7 @@
    "redfin_homes_sold": 268.0,
    "redfin_sale_to_list_ratio": 99.95854482,
    "redfin_median_sale_price_psf": 283.006447289,
-   "zhvi": 571124.6754542816
+   "zhvi": 568606.7037950716
   },
   {
    "month": "2023-06-01T00:00:00",
@@ -3967,7 +3935,7 @@
    "redfin_homes_sold": 247.0,
    "redfin_sale_to_list_ratio": 99.6546683,
    "redfin_median_sale_price_psf": 277.777777778,
-   "zhvi": 576387.9121155039
+   "zhvi": 573846.735924397
   },
   {
    "month": "2023-07-01T00:00:00",
@@ -3983,7 +3951,7 @@
    "redfin_homes_sold": 238.0,
    "redfin_sale_to_list_ratio": 99.28166057,
    "redfin_median_sale_price_psf": 270.139840512,
-   "zhvi": 580229.367663871
+   "zhvi": 577671.2552824424
   },
   {
    "month": "2023-08-01T00:00:00",
@@ -3999,7 +3967,7 @@
    "redfin_homes_sold": 217.0,
    "redfin_sale_to_list_ratio": 99.09779171000001,
    "redfin_median_sale_price_psf": 278.3203125,
-   "zhvi": 583644.1465381588
+   "zhvi": 581070.9790964299
   },
   {
    "month": "2023-09-01T00:00:00",
@@ -4015,7 +3983,7 @@
    "redfin_homes_sold": 190.0,
    "redfin_sale_to_list_ratio": 98.84954898000001,
    "redfin_median_sale_price_psf": 276.55581471,
-   "zhvi": 586711.7805169392
+   "zhvi": 584125.0885056176
   },
   {
    "month": "2023-10-01T00:00:00",
@@ -4031,7 +3999,7 @@
    "redfin_homes_sold": 178.0,
    "redfin_sale_to_list_ratio": 98.85641784,
    "redfin_median_sale_price_psf": 271.179757246,
-   "zhvi": 588741.2923091404
+   "zhvi": 586145.6525962147
   },
   {
    "month": "2023-11-01T00:00:00",
@@ -4047,7 +4015,7 @@
    "redfin_homes_sold": 170.0,
    "redfin_sale_to_list_ratio": 98.72902248,
    "redfin_median_sale_price_psf": 264.227663077,
-   "zhvi": 589834.9886741393
+   "zhvi": 587234.5270780604
   },
   {
    "month": "2023-12-01T00:00:00",
@@ -4063,7 +4031,7 @@
    "redfin_homes_sold": 169.0,
    "redfin_sale_to_list_ratio": 98.63813454,
    "redfin_median_sale_price_psf": 268.892794376,
-   "zhvi": 589994.6869263016
+   "zhvi": 587393.5212533544
   },
   {
    "month": "2024-01-01T00:00:00",
@@ -4079,7 +4047,7 @@
    "redfin_homes_sold": 178.0,
    "redfin_sale_to_list_ratio": 98.35676728,
    "redfin_median_sale_price_psf": 271.398779227,
-   "zhvi": 590876.0588172403
+   "zhvi": 588271.0073562366
   },
   {
    "month": "2024-02-01T00:00:00",
@@ -4095,7 +4063,7 @@
    "redfin_homes_sold": 213.0,
    "redfin_sale_to_list_ratio": 98.57665759999999,
    "redfin_median_sale_price_psf": 278.697571744,
-   "zhvi": 592344.1170668821
+   "zhvi": 589732.5932378904
   },
   {
    "month": "2024-03-01T00:00:00",
@@ -4111,7 +4079,7 @@
    "redfin_homes_sold": 242.0,
    "redfin_sale_to_list_ratio": 98.7146304,
    "redfin_median_sale_price_psf": 286.787211993,
-   "zhvi": 593434.633690258
+   "zhvi": 590818.3019969425
   },
   {
    "month": "2024-04-01T00:00:00",
@@ -4127,7 +4095,7 @@
    "redfin_homes_sold": 241.0,
    "redfin_sale_to_list_ratio": 98.93310448,
    "redfin_median_sale_price_psf": 285.326086957,
-   "zhvi": 594952.8268129026
+   "zhvi": 592329.8017172174
   },
   {
    "month": "2024-05-01T00:00:00",
@@ -4143,7 +4111,7 @@
    "redfin_homes_sold": 246.0,
    "redfin_sale_to_list_ratio": 98.88617798,
    "redfin_median_sale_price_psf": 288.721126689,
-   "zhvi": 595586.0670705223
+   "zhvi": 592960.2501483049
   },
   {
    "month": "2024-06-01T00:00:00",
@@ -4159,7 +4127,7 @@
    "redfin_homes_sold": 224.0,
    "redfin_sale_to_list_ratio": 98.45177184,
    "redfin_median_sale_price_psf": 279.14170237,
-   "zhvi": 595865.9282676227
+   "zhvi": 593238.8774947362
   },
   {
    "month": "2024-07-01T00:00:00",
@@ -4175,7 +4143,7 @@
    "redfin_homes_sold": 216.0,
    "redfin_sale_to_list_ratio": 98.24056447000001,
    "redfin_median_sale_price_psf": 277.789034368,
-   "zhvi": 595787.355336368
+   "zhvi": 593160.6509754342
   },
   {
    "month": "2024-08-01T00:00:00",
@@ -4191,7 +4159,7 @@
    "redfin_homes_sold": 213.0,
    "redfin_sale_to_list_ratio": 97.9209019,
    "redfin_median_sale_price_psf": 277.740740741,
-   "zhvi": 595781.278438226
+   "zhvi": 593154.600869091
   },
   {
    "month": "2024-09-01T00:00:00",
@@ -4207,7 +4175,7 @@
    "redfin_homes_sold": 202.0,
    "redfin_sale_to_list_ratio": 98.06378359,
    "redfin_median_sale_price_psf": 282.863579309,
-   "zhvi": 597245.3948023561
+   "zhvi": 594612.2622441984
   },
   {
    "month": "2024-10-01T00:00:00",
@@ -4223,7 +4191,7 @@
    "redfin_homes_sold": 197.0,
    "redfin_sale_to_list_ratio": 97.71132982,
    "redfin_median_sale_price_psf": 299.036476256,
-   "zhvi": 598883.1044532527
+   "zhvi": 596242.7515688435
   },
   {
    "month": "2024-11-01T00:00:00",
@@ -4239,7 +4207,7 @@
    "redfin_homes_sold": 171.0,
    "redfin_sale_to_list_ratio": 97.32390478,
    "redfin_median_sale_price_psf": 296.005706134,
-   "zhvi": 600457.6449424415
+   "zhvi": 597810.3502316703
   },
   {
    "month": "2024-12-01T00:00:00",
@@ -4255,7 +4223,7 @@
    "redfin_homes_sold": 178.0,
    "redfin_sale_to_list_ratio": 97.53519934,
    "redfin_median_sale_price_psf": 285.733870223,
-   "zhvi": 601349.9392075263
+   "zhvi": 598698.7105541892
   },
   {
    "month": "2025-01-01T00:00:00",
@@ -4271,7 +4239,7 @@
    "redfin_homes_sold": 195.0,
    "redfin_sale_to_list_ratio": 97.9015638,
    "redfin_median_sale_price_psf": 285.037677816,
-   "zhvi": 601791.6585502398
+   "zhvi": 599138.4824468379
   },
   {
    "month": "2025-02-01T00:00:00",
@@ -4287,7 +4255,7 @@
    "redfin_homes_sold": 211.0,
    "redfin_sale_to_list_ratio": 98.40113832,
    "redfin_median_sale_price_psf": 289.982425308,
-   "zhvi": 602085.9982045126
+   "zhvi": 599431.524417891
   },
   {
    "month": "2025-03-01T00:00:00",
@@ -4303,7 +4271,7 @@
    "redfin_homes_sold": 230.0,
    "redfin_sale_to_list_ratio": 98.33131578999999,
    "redfin_median_sale_price_psf": 292.51679659,
-   "zhvi": 601642.9047969012
+   "zhvi": 598990.384518315
   },
   {
    "month": "2025-04-01T00:00:00",
@@ -4319,7 +4287,7 @@
    "redfin_homes_sold": 246.0,
    "redfin_sale_to_list_ratio": 98.48607276,
    "redfin_median_sale_price_psf": 290.447091518,
-   "zhvi": 600728.2495044383
+   "zhvi": 598079.7617536056
   },
   {
    "month": "2025-05-01T00:00:00",
@@ -4335,7 +4303,7 @@
    "redfin_homes_sold": 263.0,
    "redfin_sale_to_list_ratio": 98.32402881,
    "redfin_median_sale_price_psf": 303.774928775,
-   "zhvi": 598860.6771881932
+   "zhvi": 596220.4231809998
   },
   {
    "month": "2025-06-01T00:00:00",
@@ -4351,7 +4319,7 @@
    "redfin_homes_sold": 274.0,
    "redfin_sale_to_list_ratio": 98.15838409999999,
    "redfin_median_sale_price_psf": 300.918178456,
-   "zhvi": 596205.2459684693
+   "zhvi": 593576.6992133728
   },
   {
    "month": "2025-07-01T00:00:00",
@@ -4367,7 +4335,7 @@
    "redfin_homes_sold": 265.0,
    "redfin_sale_to_list_ratio": 97.56379459,
    "redfin_median_sale_price_psf": 302.721953701,
-   "zhvi": 593299.5772569661
+   "zhvi": 590683.8409997891
   },
   {
    "month": "2025-08-01T00:00:00",
@@ -4383,7 +4351,7 @@
    "redfin_homes_sold": 241.0,
    "redfin_sale_to_list_ratio": 97.3542314,
    "redfin_median_sale_price_psf": 286.248830683,
-   "zhvi": 591011.3933474846
+   "zhvi": 588405.7452242697
   },
   {
    "month": "2025-09-01T00:00:00",
@@ -4399,7 +4367,7 @@
    "redfin_homes_sold": 211.0,
    "redfin_sale_to_list_ratio": 97.44677940999999,
    "redfin_median_sale_price_psf": 297.364672365,
-   "zhvi": 589798.9251721859
+   "zhvi": 587198.6225726969
   },
   {
    "month": "2025-10-01T00:00:00",
@@ -4415,7 +4383,7 @@
    "redfin_homes_sold": 195.0,
    "redfin_sale_to_list_ratio": 97.69005367,
    "redfin_median_sale_price_psf": 296.370967742,
-   "zhvi": 590081.9570237239
+   "zhvi": 587480.4065948003
   },
   {
    "month": "2025-11-01T00:00:00",
@@ -4431,7 +4399,7 @@
    "redfin_homes_sold": 178.0,
    "redfin_sale_to_list_ratio": 97.53453055,
    "redfin_median_sale_price_psf": 298.457110957,
-   "zhvi": 591494.3345416096
+   "zhvi": 588886.557229634
   },
   {
    "month": "2025-12-01T00:00:00",
@@ -4447,7 +4415,7 @@
    "redfin_homes_sold": 178.0,
    "redfin_sale_to_list_ratio": 97.31267867,
    "redfin_median_sale_price_psf": 294.236475561,
-   "zhvi": 592871.8836156124
+   "zhvi": 590258.032972057
   },
   {
    "month": "2026-01-01T00:00:00",
@@ -4463,7 +4431,7 @@
    "redfin_homes_sold": 179.0,
    "redfin_sale_to_list_ratio": 97.63700425,
    "redfin_median_sale_price_psf": 287.474332649,
-   "zhvi": 592957.6991913305
+   "zhvi": 590343.470204487
   },
   {
    "month": "2026-02-01T00:00:00",
@@ -4479,7 +4447,7 @@
    "redfin_homes_sold": 217.0,
    "redfin_sale_to_list_ratio": 98.03445492,
    "redfin_median_sale_price_psf": 282.239819005,
-   "zhvi": 592198.4461638917
+   "zhvi": 589587.56456806
   },
   {
    "month": "2026-03-01T00:00:00",
@@ -4495,7 +4463,7 @@
    "redfin_homes_sold": 230.0,
    "redfin_sale_to_list_ratio": 98.14691367,
    "redfin_median_sale_price_psf": 287.362358337,
-   "zhvi": 590752.4123999644
+   "zhvi": 588147.9060706766
   },
   {
    "month": "2026-04-01T00:00:00",
@@ -4511,7 +4479,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 588957.057581707
+   "zhvi": 586360.4666039088
   },
   {
    "month": "2026-05-01T00:00:00",
@@ -4527,7 +4495,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 587287.0654264629
+   "zhvi": 584697.8371018623
   },
   {
    "month": "2026-06-01T00:00:00",
@@ -4543,7 +4511,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 586849.531291805
+   "zhvi": 584262.2319655446
   },
   {
    "month": "2026-07-01T00:00:00",
@@ -4559,7 +4527,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 587247.7102153449
+   "zhvi": 584658.6553998054
   },
   {
    "month": "2026-08-01T00:00:00",
@@ -4575,7 +4543,7 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 588152.852739401
+   "zhvi": 585559.8073359547
   },
   {
    "month": "2026-09-01T00:00:00",
@@ -4591,7 +4559,23 @@
    "redfin_homes_sold": null,
    "redfin_sale_to_list_ratio": null,
    "redfin_median_sale_price_psf": null,
-   "zhvi": 588559.9255556541
+   "zhvi": 585965.0854515784
+  },
+  {
+   "month": "2026-10-01T00:00:00",
+   "mls_median_close_price": null,
+   "mls_median_list_price": null,
+   "mls_median_dom": null,
+   "mls_closed_count": null,
+   "redfin_median_sale_price": null,
+   "redfin_active_listings": null,
+   "redfin_months_supply": null,
+   "redfin_median_dom": null,
+   "redfin_new_listings": null,
+   "redfin_homes_sold": null,
+   "redfin_sale_to_list_ratio": null,
+   "redfin_median_sale_price_psf": null,
+   "zhvi": 585926.3906027513
   }
  ]
 }
