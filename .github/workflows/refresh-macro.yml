@@ -9,7 +9,9 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: write        # push the refresh branch
+  pull-requests: write   # open the refresh PR
+  actions: write         # dispatch CI and CodeQL on that branch
 
 jobs:
   refresh-macro:
@@ -43,14 +45,27 @@ jobs:
               print(f"::warning::FRED series returned no value: {', '.join(errored)}")
           PY
 
-      - name: Commit and push if macro.json changed
+      # So the refresh keeps working once main requires a pull request, it opens a PR instead of
+      # pushing to main. PRs opened with GITHUB_TOKEN don't trigger pull_request
+      # workflows, so CI and CodeQL are started on the branch with workflow_dispatch
+      # (one of the two events GITHUB_TOKEN may trigger).
+      - name: Open a pull request if data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add frontend/public/data/macro.json
           if git diff --cached --quiet; then
-            echo "No macro.json changes."
-          else
-            git commit -m "Refresh FRED macro snapshot"
-            git push
+            echo "No data changes."
+            exit 0
           fi
+          branch="bot/data-refresh-$(date -u +%Y%m%d)-${{ github.run_id }}"
+          git checkout -b "$branch"
+          git commit -m "Refresh FRED macro snapshot"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Refresh FRED macro snapshot" \
+            --body "Automated FRED macro refresh opened by github-actions[bot]. CI and CodeQL were dispatched on this branch; merge once they pass."
+          gh workflow run ci.yml --ref "$branch"
+          gh workflow run codeql.yml --ref "$branch"
