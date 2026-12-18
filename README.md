@@ -4,7 +4,7 @@ Market dashboard and property lookup for Houston ZIP codes **77007 / 77008 / 770
 (Heights / Rice Military / Near Northside), built on local MLS (HAR), Zillow ZHVI,
 Redfin, and HCAD bulk data, with live macro context from the FRED API.
 
-**Live site:** https://ricksterz.github.io/HoustonHousingApp/
+**Live site:** https://heightscomps.com/
 
 ## Features
 
