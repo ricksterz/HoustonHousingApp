@@ -5,8 +5,7 @@ on:
     branches: [main]
   push:
     branches: [main]
-  # Lets the data-refresh workflows start checks on a bot branch, whose PRs
-  # (opened with GITHUB_TOKEN) don't trigger pull_request runs.
+  # Manual runs, e.g. to re-check a branch whose checks didn't start.
   workflow_dispatch:
 
 # Least-privilege token: CI only checks out, lints and builds.
