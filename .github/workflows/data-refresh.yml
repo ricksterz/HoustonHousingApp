@@ -39,7 +39,7 @@ jobs:
       # pushing to main. It uses REFRESH_BOT_TOKEN (a fine-grained PAT), not GITHUB_TOKEN:
       # PRs opened with GITHUB_TOKEN don't trigger the pull_request workflows, so the
       # required checks would never run on them.
-      - name: Open a pull request if data changed
+      - name: Open a pull request if data changed, and auto-merge it
         env:
           GH_TOKEN: ${{ secrets.REFRESH_BOT_TOKEN }}
         run: |
@@ -57,3 +57,7 @@ jobs:
           gh pr create --base main --head "$branch" \
             --title "Monthly data refresh: ZHVI, Redfin, FRED" \
             --body "Automated Monthly data refresh opened by github-actions[bot]. CI and CodeQL run on this PR; merge once they pass."
+          # Auto-merge the PR once the required checks pass, so nobody has to click
+          # Merge. If every check has already passed, gh merges it right away.
+          pr_url="$(gh pr view "$branch" --json url --jq .url)"
+          gh pr merge --auto --squash --delete-branch "$pr_url"
